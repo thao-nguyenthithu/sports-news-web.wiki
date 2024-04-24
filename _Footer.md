@@ -1,0 +1,1 @@
+1. Đối tượng phục vụ của hệ thống
